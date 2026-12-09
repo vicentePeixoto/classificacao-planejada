@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classificação Planejada</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Classificação Planejada</h1>
+    <p class="sub">Quanto o time fez em relação ao que <em>deveria</em> ter feito, dado o caminho que já percorreu.</p>
+  </header>
+
+  <section class="controles">
+    <label>Ano <select id="sel-ano"></select></label>
+    <label>Campeonato <select id="sel-comp"></select></label>
+    <label>Time <select id="sel-time"></select></label>
+    <label>Meta <select id="sel-meta"></select></label>
+    <label class="pts-meta">Pontos <input type="number" id="inp-meta-pts" min="0" max="114"></label>
+    <label>Modo
+      <select id="sel-modo">
+        <option value="auto">Automático (regras do sistema)</option>
+        <option value="manual">Manual</option>
+      </select>
+    </label>
+    <label>Método
+      <select id="sel-metodo">
+        <option value="classico">Clássico (3/1/0)</option>
+        <option value="odds">Odds (ordem pelo mercado)</option>
+      </select>
+    </label>
+    <label class="rodada">Até a rodada <strong id="lbl-rodada"></strong>
+      <input type="range" id="rng-rodada" min="0" max="38">
+    </label>
+  </section>
+
+  <nav class="abas">
+    <button data-aba="time" class="ativa">Time</button>
+    <button data-aba="jogos">Jogos e placares</button>
+    <button data-aba="classif">Classificação planejada</button>
+    <button data-aba="regras">Regras do sistema</button>
+  </nav>
+
+  <div id="aviso-comp"></div>
+  <main>
+    <section id="aba-time" class="aba"></section>
+    <section id="aba-jogos" class="aba" hidden></section>
+    <section id="aba-classif" class="aba" hidden></section>
+    <section id="aba-regras" class="aba" hidden></section>
+  </main>
+
+  <footer class="rodape">
+    <span class="fonte-wrap"><span id="fonte"></span><br><span id="ao-vivo"></span><span class="autor">Desenvolvido por Vicente Peixoto</span></span>
+    <span class="acoes">
+      <button id="btn-exportar">Exportar dados</button>
+      <label class="btn">Importar <input type="file" id="inp-importar" accept=".json" hidden></label>
+      <button id="btn-resetar">Apagar edições</button>
+    </span>
+  </footer>
+
+  <script src="data/br-a-2026.js"></script>
+  <script src="data/br-b-2026.js"></script>
+  <script src="data/br-c-2026.js"></script>
+  <script src="data/br-d-2026.js"></script>
+  <script src="data/paulista-2026.js"></script>
+  <script src="data/gaucho-2026.js"></script>
+  <script src="data/carioca-2026.js"></script>
+  <script src="data/mineiro-2026.js"></script>
+  <script src="data/br-a-2027.js"></script>
+  <script src="data/br-b-2027.js"></script>
+  <script src="data/br-c-2027.js"></script>
+  <script src="data/paulista-2027.js"></script>
+  <script src="data/gaucho-2027.js"></script>
+  <script src="data/mineiro-2027.js"></script>
+  <script src="data/carioca-2027.js"></script>
+  <script src="data/catarinense-2027.js"></script>
+  <script src="data/baiano-2027.js"></script>
+  <script src="src/engine.js"></script>
+  <script src="src/espn.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
