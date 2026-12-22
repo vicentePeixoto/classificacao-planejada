@@ -23,6 +23,8 @@ body { margin: 0; padding: 0 24px 40px; max-width: 1200px; margin-inline: auto; 
 .topo { padding: 20px 0 8px; }
 .topo h1 { margin: 0; font-size: 1.6rem; color: var(--acento); }
 .sub { margin: 4px 0 0; color: var(--suave); }
+.credito { margin: 6px 0 0; font-size: .85rem; color: var(--suave); }
+.credito a { color: var(--acento); }
 
 .controles {
   display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end;
