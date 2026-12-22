@@ -125,6 +125,7 @@ button:hover, .btn:hover { border-color: var(--acento); }
 .dica .nota { color: #cfd5d1; }
 table.jogos td.acum { font-weight: 700; white-space: nowrap; border-left: 1px solid var(--linha); }
 .rodape .autor { display: inline-block; margin-top: 6px; color: var(--tinta); font-weight: 600; }
+.rodape .autor a { color: inherit; overflow-wrap: anywhere; }
 .aviso-comp { background: #eef4fb; border: 1px solid #c9dcf0; color: #1e3a5f; padding: 8px 12px; border-radius: 8px; font-size: .86rem; margin: 0 0 14px; }
 .rodape .ao-vivo { display: block; margin-top: 6px; }
 .rodape .ao-vivo.ok { color: var(--verde); }
